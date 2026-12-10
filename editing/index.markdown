@@ -46,7 +46,7 @@ layout: editing
 <div class="item">
 	<a href="https://www.internationaleonline.org/">
 		<div class="cover">
-			<img src="/uploads/Screenshot%202024-12-24%20at%2015.53.55.png">
+			<img src="https://www.internationaleonline.org/site/assets/files/238410/collective_study_vol2_thumbnail.0x1200.webp">
 		</div>
 		<div class="description">
 			<h3>L'Internationale Online</h3>
