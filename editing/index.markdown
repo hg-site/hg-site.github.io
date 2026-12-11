@@ -44,6 +44,19 @@ layout: editing
 </div>
 
 <div class="item">
+	<a href="https://www.silverpress.org/products/angst?srsltid=AY6E962x5zCTMAwXflKAS0amcedCmYfwjA9xYNphMIF-Vy-ZsIZjqOoM">
+		<div class="cover">
+			<img src="https://www.silverpress.org/cdn/shop/files/angst-cover.png?v=1790611067&width=1535">
+		</div>
+		<div class="description">
+			<h3>Angst, Hélène Cixous</h3>
+			<p class="publisher">Silver Press, London, 2026</p>
+			<p class="role">Copy-editing</p>
+		</div>
+	</a>
+</div>
+
+<div class="item">
 	<a href="https://www.internationaleonline.org/">
 		<div class="cover">
 			<img src="https://www.internationaleonline.org/site/assets/files/238410/collective_study_vol2_thumbnail.0x1200.webp">
@@ -62,7 +75,7 @@ layout: editing
 			<img src="https://www.internationaleonline.org/site/assets/files/224328/black-archives_thumbnail.0x1200.webp">
 		</div>
 		<div class="description">
-			<h3>Black Archives / Archivos negros</h3>
+			<h3>Archivos negros / Black Archives</h3>
 			<p class="publisher">L’Internationale Online, 2026</p>
 			<p class="role">Copy-editing</p>
 		</div>
