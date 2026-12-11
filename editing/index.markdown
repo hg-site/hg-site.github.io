@@ -59,7 +59,7 @@ layout: editing
 <div class="item">
 	<a href="https://www.internationaleonline.org/publications/black-archives/">
 		<div class="cover">
-			<img src="https://www.internationaleonline.org/publications/black-archives/">
+			<img src="https://www.internationaleonline.org/site/assets/files/224328/black-archives_thumbnail.0x1200.webp">
 		</div>
 		<div class="description">
 			<h3>Black Archives / Archivos negros</h3>
