@@ -63,7 +63,7 @@ layout: editing
 		</div>
 		<div class="description">
 			<h3>Black Archives / Archivos negros</h3>
-			<p class="L’Internationale Online, 2026">L</p>
+			<p class="publisher">L’Internationale Online, 2026</p>
 			<p class="role">Copy-editing</p>
 		</div>
 	</a>
