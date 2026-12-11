@@ -11,7 +11,7 @@ layout: editing
 		</div>
 		<div class="description">
 			<h3>Commentaries. Vai pure, Carla Lonzi, Karolin Meunier</h3>
-			<p class="publisher">b_books, 2026</p>
+			<p class="publisher">b_books, Berlin, 2026</p>
 			<p class="role">Editorial advisor, copy-editing</p>
 		</div>
 	</a>
@@ -24,7 +24,7 @@ layout: editing
 		</div>
 		<div class="description">
 			<h3>Border of Time / Borde del tiempo, Ulf Rollof</h3>
-			<p class="publisher">RM Editorial, 2026</p>
+			<p class="publisher">Editorial RM, Barcelona, 2026</p>
 			<p class="role">Editor, editorial consultation</p>
 		</div>
 	</a>
@@ -49,9 +49,22 @@ layout: editing
 			<img src="https://www.internationaleonline.org/site/assets/files/238410/collective_study_vol2_thumbnail.0x1200.webp">
 		</div>
 		<div class="description">
-			<h3>L'Internationale Online</h3>
-			<p class="publisher">L'Internationale, 2021 – present</p>
-			<p class="role">Editing, copy-editing</p>
+			<h3>L’Internationale Online</h3>
+			<p class="publisher">L’Internationale, 2021 – present</p>
+			<p class="role">Editing, copy-editing, editorial coordination</p>
+		</div>
+	</a>
+</div>
+
+<div class="item">
+	<a href="https://www.internationaleonline.org/publications/black-archives/">
+		<div class="cover">
+			<img src="https://www.internationaleonline.org/publications/black-archives/">
+		</div>
+		<div class="description">
+			<h3>Black Archives / Archivos negros</h3>
+			<p class="L’Internationale Online, 2026">L</p>
+			<p class="role">Copy-editing</p>
 		</div>
 	</a>
 </div>
@@ -63,7 +76,7 @@ layout: editing
 		</div>
 		<div class="description">
 			<h3>Cybernetics, or Ghosts?</h3>
-			<p class="publisher">Subtext, 2024</p>
+			<p class="publisher">Subtext, Berlin, 2024</p>
 			<p class="role">Editing, editorial consultation</p>
 		</div>
 	</a>
@@ -76,7 +89,7 @@ layout: editing
 		</div>
 		<div class="description">
 			<h3>Digital Diaries</h3>
-			<p class="publisher">JSF, 2024</p>
+			<p class="publisher">JSF, Düsseldorf, 2024</p>
 			<p class="role">English editor</p>
 		</div>
 	</a>
@@ -89,7 +102,7 @@ layout: editing
 		</div>
 		<div class="description">
 			<h3>Fifth Quarter: Derek Jarman, Keith Collins & Dungeness</h3>
-			<p class="publisher">Subtext, 2023</p>
+			<p class="publisher">Subtext, Berlin, 2023</p>
 			<p class="role">Copy-editing</p>
 		</div>
 	</a>
@@ -102,7 +115,7 @@ layout: editing
 		</div>
 		<div class="description">
 			<h3>Climate: Our Right to Breathe</h3>
-			<p class="publisher">K. Verlag / L'Internationale, 2022</p>
+			<p class="publisher">K. Verlag / L’Internationale, 2022</p>
 			<p class="role">Developmental editing, copy-editing</p>
 		</div>
 	</a>
@@ -115,7 +128,7 @@ layout: editing
 		</div>
 		<div class="description">
 			<h3>at dawn</h3>
-			<p class="publisher">JSF Berlin, 2022</p>
+			<p class="publisher">JSF, Berlin, 2022</p>
 			<p class="role">Editing</p>
 		</div>
 	</a>
